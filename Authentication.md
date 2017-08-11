@@ -1,5 +1,3 @@
-=== Authentication ===
-
 1. Send a GET request to https://monportail.ulaval.ca/auth/deleguer/?urlretour=https://monportail.ulaval.ca. You will be redirected four times:
     1. You will be redirected to https://api.ulaval.ca/ul/auth/oauth/v2/authorize?response_type=code&client_id=<some_unknown_id>&redirect_uri=https://monportail.ulaval.ca/auth/retour/&scope=scope_test&state=<some_unknown_uuid>. 
     2. You will be redirected to https://api.ulaval.ca/ul/auth/oauth/v2/login?session_id=<some_unknown_id>. 
