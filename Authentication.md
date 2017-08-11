@@ -14,7 +14,7 @@ password=<your password>
 
 This will redirect you three times:
 
-1. You will be redirected to https://api.ulaval.ca/F5Networks-SSO-Resp?SSO_ORIG_URI=aHR0cHM6Ly9hcGkudWxhdmFsLmNhL3VsL2F1dGgvb2F1dGgvdjIvbG9naW4%<session_id>%3d&TOKEN=5ba7ef06 (where the parameter `SSO_ORIG_URI` is the string https://api.ulaval.ca/ul/auth/oauth/v2/login?session_id=<session_id> encoded in base64).
+1. You will be redirected to https://api.ulaval.ca/F5Networks-SSO-Resp?SSO_ORIG_URI=aHR0cHM6Ly9hcGkudWxhdmFsLmNhL3VsL2F1dGgvb2F1dGgvdjIvbG9naW4%<session_id>%3d&TOKEN=<some_token> (where the parameter `SSO_ORIG_URI` is the string https://api.ulaval.ca/ul/auth/oauth/v2/login?session_id=<session_id> encoded in base64).
 2. You will be redirected to https://api.ulaval.ca/ul/auth/oauth/v2/login?session_id=<session_id>.
 3. You will be redirected to https://monportail.ulaval.ca/auth/retour/?code=<some_uuid>&state=<some_uuid>&scope=scope_test.
 
