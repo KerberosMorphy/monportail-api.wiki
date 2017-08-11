@@ -7,12 +7,12 @@
     4. Finally, you will be redirected to https://authentification.ulaval.ca/my.policy.
 3. Send a POST request to `https://authentification.ulaval.ca/my.policy` with the mime type `application/x-www-form-urlencoded`. The parameters are:
 
-{{{
+```json
 vhost=standard
 rememberMe=0
 username=<your idul>
 password=<your password>
-}}}
+```
 
 This will redirect you three times:
 
